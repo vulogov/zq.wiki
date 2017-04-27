@@ -1,3 +1,3 @@
 Main categories:
 
-1. [(Hosts)](Hosts)
+1. [(Hosts)]((Hosts))
