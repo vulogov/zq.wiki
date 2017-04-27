@@ -1,1 +1,3 @@
-Welcome to the zq wiki!
+Here will be a Wikipedia for all things ZQL
+---
+
